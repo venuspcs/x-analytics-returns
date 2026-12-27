@@ -1,5 +1,7 @@
 # X Analytics Returns
 
+> **[💖 Help me keep this free - Sponsor Now →](https://github.com/sponsors/venuspcs)**
+
 **X Analytics Returns** is a free browser extension that brings creator-grade analytics back inside X. It puts an Analytics Graph icon on every post, reply and article, with a hover card that shows public stats and your private breakdown, and it adds Net Followers Gained, OCR Growth, Creator Insights, a Best Time to Post heatmap, Top Posts with CSV export, exact timeline counts, hover menus, Quick Mute / Block, a Translate button and article shortcuts.
 
 Richard Colbert (@VeteranPrepper) makes X Analytics Returns.
