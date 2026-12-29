@@ -11,7 +11,8 @@ Richard Colbert (@VeteranPrepper) makes X Analytics Returns.
 ## Download
 
 - **Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers:** get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/x-analytics-returns/fdocclnhboiecokpigdjggdppbdhkdon), or download [X-Analytics-Returns-0.6.3-Chromium.zip](https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Chromium.zip)
-- **Firefox 140 or newer:** download [X-Analytics-Returns-0.6.3-Firefox.zip](https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Firefox.zip)
+- **Microsoft Edge:** get it from [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hnbcchehmcdaaiolpjiiomekkecipimn) (version 0.6.1)
+- **Firefox 140 or newer:** get it from [Firefox Add-ons](https://addons.mozilla.org/addon/x-analytics-returns/), or download [X-Analytics-Returns-0.6.3-Firefox.zip](https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/X-Analytics-Returns-0.6.3-Firefox.zip)
 - **Checksums:** [SHA256SUMS](https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/SHA256SUMS) and [SHA256SUMS.txt](https://github.com/venuspcs/x-analytics-returns/releases/download/v0.6.3/SHA256SUMS.txt)
 
 All releases: [Releases](https://github.com/venuspcs/x-analytics-returns/releases)
@@ -24,6 +25,14 @@ All releases: [Releases](https://github.com/venuspcs/x-analytics-returns/release
 - The Post My Analytics button text stays readable in X's light and dim themes, including when you switch theme while the bar is showing.
 
 ## Install
+
+Install directly from your browser's store:
+
+- **Chrome and other Chromium browsers:** [Chrome Web Store](https://chromewebstore.google.com/detail/x-analytics-returns/fdocclnhboiecokpigdjggdppbdhkdon)
+- **Microsoft Edge:** [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hnbcchehmcdaaiolpjiiomekkecipimn) (version 0.6.1)
+- **Firefox:** [Firefox Add-ons](https://addons.mozilla.org/addon/x-analytics-returns/)
+
+**Manual installation**
 
 Each zip includes an `INSTALL.txt` guide.
 
